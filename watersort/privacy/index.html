@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Water Sort privacy</title>
+  <style>
+    body { margin: 0; background: #0F0F12; color: #F5F5F0; font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    a { color: #F5C26B; }
+    h1 { font-size: 1.75rem; font-weight: 600; }
+    h2 { font-size: 1.15rem; margin-top: 2rem; }
+    .note { background: #1F1F24; border-radius: 12px; padding: 1rem 1.1rem; }
+    .muted { color: #BFBFB8; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Water Sort privacy</h1>
+    <p class="muted">10 December 2026. This page describes the game as it is built today.</p>
+
+    <div class="note">
+      <p>Published by Zinovaio OÜ, Järvevana tee 9, 11314 Tallinn, Estonia.</p>
+      <p>Questions or requests: <a href="mailto:kareemahmed@zinova.io">kareemahmed@zinova.io</a></p>
+    </div>
+
+    <h2>What the game does</h2>
+    <p>Water Sort is an offline puzzle. You pour colors between bottles on your device. The current game does not require an account, a network connection, or a purchase.</p>
+    <p>The game includes Google Mobile Ads (with Google&rsquo;s consent tool) and the app stores&rsquo; purchase systems so that optional rewarded videos and purchases can be offered. In this build they are switched off for players: the game does not request ads, offers no purchases, and does not send gameplay to a server. This page will be updated before ads or purchases are turned on. The game includes no analytics or crash-reporting SDK.</p>
+    <p>After a few wins the game may ask the app store to show its rating prompt. On Android this uses Google Play In-App Review; on iOS it uses the system rating prompt. The store decides whether to show it, and any rating you leave is handled by the store, not by the game.</p>
+
+    <h2>Information stored on the device</h2>
+    <p>The game writes local files and does not upload them:</p>
+    <ul>
+      <li><code>save.json</code> stores the current level, the board, the move count, and the levels you have finished.</li>
+      <li><code>settings.json</code> stores sound, haptics, the Reduce motion choice, and whether the tutorial is finished.</li>
+      <li><code>hints.json</code> stores the UTC date key for the daily hint allowance, how many free hints remain that day, and any rewarded-hint balance. It does not store a name, an advertising id, or a precise location.</li>
+      <li><code>progress.json</code> stores the stars you earned, the days you finished the daily puzzle, your streak, the theme you chose, and how many levels you have finished for the first time.</li>
+      <li><code>telemetry.json</code> stores local timing, hint/restart counts, and a board/move anchor for resuming measurements. It is not uploaded; board contents are excluded from analytics events.</li>
+    </ul>
+    <p>A damaged save file is deleted. The hint file is kept separately. Android backup of the app is turned off.</p>
+
+    <h2>What is not collected</h2>
+    <p>This build does not collect contact details, precise location, photos, identifiers for advertising, or usage data on a server. The iOS privacy manifest reports no tracking and no collected data types.</p>
+
+    <h2>Children</h2>
+    <p>The game is not directed at children and does not ask for a child’s personal information. No age rating has been filed yet.</p>
+
+    <h2>Changes</h2>
+    <p>If a later version adds analytics, crash reports, or ads, this page and the store forms must be updated before that version is distributed. Consent would be required before an advertising request.</p>
+    <p><a href="../support/index.html">Support</a></p>
+  </main>
+</body>
+</html>
